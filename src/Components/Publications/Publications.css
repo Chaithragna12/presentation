@@ -1,0 +1,245 @@
+.publication {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 100px 0;
+}
+
+.publication-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.publication-main {
+  background: white;
+  border-radius: 25px;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 50px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.publication-main::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 25px;
+  padding: 2px;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  z-index: -1;
+}
+
+.publication-icon {
+  font-size: 4rem;
+  flex-shrink: 0;
+}
+
+.publication-text h3 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.publication-text p {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  line-height: 1.6;
+}
+
+.publication-text strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.publication-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid transparent;
+}
+.publication-features {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 50px;
+  overflow-x: auto;
+  margin-bottom: 70px;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  border-top-color: #667eea;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.feature-card h4 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #7f8c8d;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.publisher-info {
+  margin-bottom: 40px;
+}
+
+.publisher-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #667eea;
+}
+
+.bottom-right-logo {
+  position: absolute;        /* Ensure it can be positioned */
+  width: 90px;
+  height: 90px;
+  bottom: 120px;              /* Distance from bottom */
+  right: 300px;               /* Distance from right */
+}
+
+.publisher-card h4 {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.publisher-card p {
+  color: #7f8c8d;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.publisher-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.publication-note {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.note-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.publication-note p {
+  color: #856404;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.publication-note strong {
+  color: #533f03;
+}
+a{
+  text-decoration: none;
+  color: darkblue;
+}
+@media (max-width: 768px) {
+  .publication-main {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 25px;
+  }
+
+  .publication-text h3 {
+    font-size: 1.8rem;
+  }
+
+  .publication-text p {
+    font-size: 1rem;
+  }
+
+  .publication-features {
+    grid-template-columns: 1fr;
+  }
+
+  .publisher-highlights {
+    justify-content: center;
+  }
+
+  .publication-note {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.publication-text-with-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex: 1;
+}
+
+.publication-inline-logo {
+  max-width: 100px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .publication-text-with-logo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .publication-inline-logo {
+    max-width: 80px;
+    margin-top: 20px;
+  }
+}
