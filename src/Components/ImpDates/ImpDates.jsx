@@ -5,7 +5,7 @@ const ImportantDates = () => {
   const dates = [
     {
       event: "Registration Deadline",
-      date: "9th August 2025",
+      date: "18th August 2025",
       icon: "📝",
       status: "upcoming"
     },
@@ -85,7 +85,7 @@ const ImportantDates = () => {
             <div className="reminder-card">
               <div className="reminder-icon">⏰</div>
               <h4>Registration Closes Soon</h4>
-              <p>Make sure to register before 9th August 2025</p>
+              <p>Make sure to register before 18th August 2025</p>
             </div>
             <div className="reminder-card">
               <div className="reminder-icon">👥</div>

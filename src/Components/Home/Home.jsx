@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './Home.css';
 import logo from '../../assets/sponsors.jpg';
-import registerLogo from '../../assets/reg.jpg';
+import registerLogo from '../../assets/regi.jpeg';
 
 const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -112,7 +112,7 @@ const Home = () => {
           <div className="quick-info">
             <div className="info-card">
               <h4>Registration Deadline</h4>
-              <p>9th August 2025</p>
+              <p>18th August 2025</p>
             </div>
             <div className="info-card">
               <h4>Registration Fee</h4>
