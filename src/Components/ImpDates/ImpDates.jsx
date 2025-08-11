@@ -95,7 +95,7 @@ const ImportantDates = () => {
             <div className="reminder-card">
               <div className="reminder-icon">💳</div>
               <h4>Registration Fee</h4>
-              <p>₹100 (offline) or ₹50 (online) per team</p>
+              <p>₹100 (offline) or ₹50 (online) per person</p>
             </div>
           </div>
         </div>
